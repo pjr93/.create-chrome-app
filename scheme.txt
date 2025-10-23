@@ -1,0 +1,13 @@
+ThorChat:Tc
+/deprecated
+/prompt
+/data
+/test
+app.html
+app.css
+main.js
+background.js
+manifest.json
+README.md
+.gitignore
+icon,16,32,48,128,.png
