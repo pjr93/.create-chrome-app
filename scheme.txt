@@ -1,4 +1,4 @@
-ThorChat:Tc
+Name:N
 /deprecated
 /prompt
 /data
